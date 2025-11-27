@@ -1,0 +1,18 @@
+{"type": "insert", "trx_id": 1, "user_id": 10, "amount": 50000, "ts": "2025-11-27T08:00:00"}
+{"type": "update", "trx_id": 1, "amount": 70000, "ts": "2025-11-27T08:05:00"}
+{"type": "delete", "trx_id": 1, "ts": "2025-11-27T08:10:00"}
+{"type": "insert", "trx_id": 2, "user_id": 11, "amount": 150000, "ts": "2025-11-27T08:01:00"}
+{"type": "update", "trx_id": 2, "amount": 155000, "ts": "2025-11-27T08:06:00"}
+{"type": "insert", "trx_id": 3, "user_id": 12, "amount": 20000, "ts": "2025-11-27T08:02:30"}
+{"type": "insert", "trx_id": 4, "user_id": 13, "amount": 32000, "ts": "2025-11-27T08:03:15"}
+{"type": "update", "trx_id": 4, "amount": 40000, "ts": "2025-11-27T08:07:00"}
+{"type": "delete", "trx_id": 4, "ts": "2025-11-27T08:11:30"}
+{"type": "insert", "trx_id": 5, "user_id": 12, "amount": 75000, "ts": "2025-11-27T08:04:10"}
+{"type": "insert", "trx_id": 6, "user_id": 15, "amount": 90000, "ts": "2025-11-27T08:05:20"}
+{"type": "update", "trx_id": 6, "amount": 95000, "ts": "2025-11-27T08:12:00"}
+{"type": "insert", "trx_id": 7, "user_id": 16, "amount": 30000, "ts": "2025-11-27T08:06:50"}
+{"type": "delete", "trx_id": 7, "ts": "2025-11-27T08:08:30"}
+{"type": "insert", "trx_id": 8, "user_id": 17, "amount": 115000, "ts": "2025-11-27T08:07:10"}
+{"type": "insert", "trx_id": 9, "user_id": 18, "amount": 44000, "ts": "2025-11-27T08:08:45"}
+{"type": "update", "trx_id": 9, "amount": 50000, "ts": "2025-11-27T08:12:40"}
+{"type": "insert", "trx_id": 10, "user_id": 19, "amount": 68000, "ts": "2025-11-27T08:09:05"}
